@@ -1,0 +1,9 @@
+Manufacturer=SAMTEC
+PartNumber=TST-110-01-L-D
+PartCategory=Connector
+PackageCategory=Other
+PinCount=20
+Version=2.1
+Released=2020-05-29 13:23:42
+Downloaded=2026-11-20 03:11:19
+3D=Y

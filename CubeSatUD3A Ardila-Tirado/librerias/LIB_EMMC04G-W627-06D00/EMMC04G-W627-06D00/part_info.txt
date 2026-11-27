@@ -1,0 +1,9 @@
+Manufacturer=Kingston Technology
+PartNumber=EMMC04G-W627-06D00
+PartCategory=Integrated Circuit
+PackageCategory=BGA
+PinCount=153
+Version=1.1
+Released=2024-03-01 16:09:53
+Downloaded=2026-11-04 19:45:04
+3D=Y

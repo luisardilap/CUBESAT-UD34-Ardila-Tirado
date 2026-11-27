@@ -1,0 +1,9 @@
+Manufacturer=Infineon
+PartNumber=S25HL512TFANHI010
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline No-lead
+PinCount=9
+Version=1.1
+Released=2019-11-26 15:44:03
+Downloaded=2026-11-17 13:24:34
+3D=Y

@@ -10,6 +10,51 @@ Project Outputs*/
 *.PcbDoc.Zip
 *.lck
 *.bak
+*.LOG
+
+# Modelos para otros programas EDA
+*.cdf
+*.laf
+*.fft
+*.pkf
+*.prt
+*.ptf
+*.css
+*.dsl
+*.asc
+*.lbr
+*.dsn
+*.dra
+*.psm
+*.olb
+*.bxl
+*.kicad_mod
+*.kicad_sym
+
+# Librerías para otros programas EDA
+**/librerias/**/Altair/
+**/librerias/**/Allegro/
+**/librerias/**/CADSTAR/
+**/librerias/**/CR-5000/
+**/librerias/**/CR-8000/
+**/librerias/**/Capture/
+**/librerias/**/DesignSpark PCB/
+**/librerias/**/EAGLE/
+**/librerias/**/Easy-PC/
+**/librerias/**/EasyEDA/
+**/librerias/**/KiCad/
+**/librerias/**/OrCAD_Allegro16/
+**/librerias/**/PADS/
+**/librerias/**/Proteus/
+**/librerias/**/Pulsonix/
+**/librerias/**/Quadcept/
+**/librerias/**/TARGET 3001!/
+**/librerias/**/Xpedition/
+**/librerias/**/eCADSTAR/
+**/librerias/**/xDX Designer/
+
+# Archivos auxiliares de importación
+*.epw
 
 # Archivos temporales de Windows y Office
 Thumbs.db
