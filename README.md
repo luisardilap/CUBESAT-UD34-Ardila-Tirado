@@ -1,152 +1,243 @@
-# CubeSat UD34 — Tarjeta On-Board Computer (OBC)
+# CubeSat UD34 — Diseño electrónico de la OBC
 
-Diseño electrónico y captura esquemática de la tarjeta de computador de a bordo
-del CubeSat UD34, correspondiente a la **Práctica 4** del Laboratorio de Diseño
-de Productos Electrónicos.
+## Información del proyecto
 
----
+**Universidad de Antioquia**  
+Facultad de Ingeniería  
+Departamento de Ingeniería Electrónica y Telecomunicaciones  
+Laboratorio de Diseño de Productos Electrónicos  
+Semestre 2026-2
 
-## Identificación
+### Integrantes
 
-| Campo | Valor |
-|---|---|
-| **Tarjeta** | On-Board Computer (OBC) — PCB-2 de la arquitectura de la Práctica 3 |
-| **Integrantes** | Luis Alberto Ardila Páez · Daniel Esteban Tirado Rojas |
-| **Curso** | Laboratorio de Diseño de Productos Electrónicos, 2026-2 |
-| **Institución** | Departamento de Ingeniería Electrónica y Telecomunicaciones, Universidad de Antioquia |
-| **Versión de Altium Designer** | *[completar: versión exacta utilizada]* |
-| **Etiqueta de esta entrega** | `entrega-practica-cuatro` |
-
-### Resumen técnico
-
-| Parámetro | Valor |
-|---|---|
-| Microcontrolador | STM32L496ZGT6 (ARM Cortex-M4 con FPU, LQFP144) |
-| Hojas esquemáticas | 13 (1 principal + 12 subordinadas) |
-| Componentes | 125 unidades en 38 líneas de BOM |
-| Costo de componentes | USD 87,98 por tarjeta a precio unitario |
-| Interfaz con el satélite | Dos conectores PC/104 de 52 contactos (`H1`, `H2`) |
+- Luis Alberto Ardila Páez
+- Daniel Esteban Tirado Rojas
 
 ---
 
-## Contenido del repositorio
+## 1. Descripción del proyecto
 
-```
-/
-├── README.md                       Este archivo
-├── Altium/                         Proyecto nativo
-│   ├── CubeSatUD3A_Ardila-Tirado.PrjPcb
-│   ├── *.SchDoc                    13 hojas esquemáticas
-│   ├── *.Harness                   Definiciones de arnés
-│   ├── ActiveBOM.BomDoc            Lista de materiales gestionada
-│   └── OBC.PcbDoc                  Documento de PCB (vacío en esta entrega)
-├── Librerias/                      Librerías propias editables
-│   ├── *.SchLib                    Símbolos
-│   └── *.PcbLib                    Huellas
-├── Datasheets/                     Hojas de datos y notas de aplicación
-├── Calculos/
-│   └── Calculos_Practica4_OBC.xlsx Matriz de restricciones, cálculos y costos
-├── Entregables/
-│   ├── Informe_Practica4.pdf       Informe técnico
-│   ├── Esquematicos_OBC.pdf        13 hojas exportadas
-│   ├── BOM_OBC.xlsx                BOM exportada
-│   └── Validacion_ERC.png          Evidencia de la verificación eléctrica
-└── Informe/                        Fuentes LaTeX del informe
-    ├── informe_practica4.tex
-    └── figures/
-```
+El CubeSat UD34 es un nanosatélite de formato 1U concebido para la adquisición de imágenes multiespectrales de las regiones cafeteras de Colombia, desde una órbita heliosíncrona de referencia de 550 km.
 
----
+El sistema está conformado por cuatro tarjetas electrónicas principales:
 
-## Cómo abrir el proyecto
+- **OBC:** computador de a bordo.
+- **EPS:** sistema de alimentación y gestión de energía.
+- **COM:** sistema de comunicaciones.
+- **CAM:** sistema de adquisición de imágenes multiespectrales.
 
-### Requisitos
+Este repositorio contiene el desarrollo electrónico de la tarjeta OBC, elaborado a partir de los requisitos, especificaciones técnicas y arquitectura definidos en la práctica 3.
 
-- Altium Designer *[completar: versión]* o posterior.
-- **Sesión iniciada en la cuenta de Altium.** Varios componentes provienen del
-  catálogo en la nube (sus referencias de librería empiezan por `CMP-`), por lo
-  que sus huellas solo se resuelven con conexión. Sin sesión activa, el proyecto
-  abre pero los componentes aparecen sin huella asignada.
+## 2. Objetivos del diseño
 
-### Pasos
+La OBC constituye la unidad central de procesamiento, almacenamiento y coordinación de los subsistemas del CubeSat.
 
-1. Clonar el repositorio:
-   ```
-   git clone https://github.com/luisardilap/CUBESAT-UD34-Ardila-Tirado.git
-   ```
-2. Abrir `Altium/CubeSatUD3A_Ardila-Tirado.PrjPcb` desde
-   **File → Open Project**.
-3. Verificar en el panel **Projects** que el proyecto quede como activo
-   (en negrita).
-4. Añadir la carpeta `Librerias/` en
-   **Project → Project Options → Search Path Libraries**, para que el proyecto
-   resuelva sus dependencias en cualquier equipo.
-5. Abrir `Top.SchDoc` para ver la jerarquía completa. Doble clic sobre
-   cualquier bloque entra a esa hoja; el botón de subir jerarquía regresa.
+Sus principales funciones son:
 
-### Verificar el diseño
+- Procesamiento y almacenamiento de imágenes.
+- Coordinación de los subsistemas electrónicos.
+- Adquisición de información de los sensores de actitud.
+- Control de ruedas de reacción y magnetorquers.
+- Comunicación con las tarjetas EPS, COM y CAM.
+- Supervisión del funcionamiento del microcontrolador.
+- Programación, depuración y diagnóstico del sistema.
 
-**Project → Validate PCB Project.** El resultado esperado se describe en la
-sección siguiente.
+## 3. Arquitectura electrónica de la OBC
 
-### Exportar los entregables
+El diseño se basa en el microcontrolador STM32H743IIT6, complementado con memorias externas, sensores, interfaces de comunicación y circuitos auxiliares.
+### Arquitectura general del CubeSat
 
-- Esquemáticos en PDF: **File → Smart PDF**, alcance *Current Project*,
-  calidad vectorial.
-- BOM: abrir `ActiveBOM.BomDoc` y exportar a Excel. Requiere conexión para
-  actualizar los precios de proveedor.
+<p align="center">
+  <img src="Evidencias/arquitectura_cubesat.png" width="850">
+</p>
 
----
+### Organización jerárquica de la OBC
 
-## Estado del diseño
+<p align="center">
+  <img src="Evidencias/conexiones_jerarquicas.png" width="850">
+</p>
 
-### Verificación eléctrica
+### Componentes principales
 
-La validación reporta **20 mensajes de error**, ninguno de los cuales indica una
-conexión incorrecta. Se clasifican así:
-
-| Cantidad | Mensaje | Naturaleza |
+| Componente | Referencia | Función |
 |---|---|---|
-| 17 | *Net has only one pin* | Recursos reservados y dos interfaces pendientes de llevar al conector |
-| 2 | *Net contains multiple Output Pins* | Búferes de tres estados en las líneas MISO: excepción justificada |
-| 1 | *Input Port / Output Sheet Entry* | Inconsistencia de declaración de dirección en `nRESET` |
+| Microcontrolador | STM32H743IIT6 | Procesamiento central |
+| SDRAM | IS42S83200G-7TL | Memoria volátil de 32 MB |
+| eMMC | EMMC04G-W627-06D00 | Almacenamiento de 4 GB |
+| Flash NOR | S25HL512TFANHI010 | Almacenamiento no volátil de 64 MB |
+| MRAM | MR25H40MDF | Almacenamiento de parámetros críticos |
+| IMU | ISM330DLCTR | Medición de aceleración y velocidad angular |
+| Magnetómetro | MMC5983MA | Medición del campo magnético |
+| Transceptor CAN | TCAN332GDCNT | Comunicación entre subsistemas |
+| Watchdog | TPL5010 | Supervisión del microcontrolador |
+| Conectores PC/104 | ESQ-126-39-G-D-001 | Interconexión entre tarjetas |
 
-El análisis completo está en la sección de verificación del informe técnico.
+### Interfaces implementadas
 
-### Recursos reservados
+| Interfaz | Aplicación |
+|---|---|
+| FMC | Comunicación con la SDRAM |
+| SDMMC | Comunicación con la eMMC |
+| Quad SPI | Memoria Flash NOR |
+| SPI | Sensores, MRAM y comunicaciones |
+| CAN | Comunicación interna del CubeSat |
+| I2C | Comunicación con subsistemas externos |
+| DCMI | Adquisición de imágenes |
+| UART | Ruedas de reacción, comunicaciones y depuración |
+| PWM | Control externo de magnetorquers |
+| ADC | Adquisición de señales analógicas |
+| SWD | Programación y depuración |
+| GPIO | Control, supervisión y expansión |
 
-El diseño deja deliberadamente disponibles 16 líneas de propósito general hacia
-el conector de pila, 9 GPIO adicionales, 12 entradas de ADC y 2 UART. Cada línea
-de `PC104_GPIO` admite varias funciones alternas del microcontrolador, de modo
-que puede reconfigurarse por software sin rehacer la PCB.
+## 4. Cambios respecto a la práctica 3
 
-### Pendientes conocidos
+Durante el desarrollo detallado del diseño electrónico se realizaron modificaciones orientadas a simplificar la arquitectura y mantener los recursos necesarios para las funciones de la OBC.
 
-- [ ] Reducir `R14` a 6,79 kΩ con tolerancia del 1 % (periodo del watchdog)
-- [ ] Sustituir `RC1608F60R4CS`, reportado en estado *End of Life*
-- [ ] Completar descripciones vacías o genéricas en 8 líneas de la BOM
-- [ ] Llevar `ADC1`/`ADC3` (interfaz IF-02) e `I2C1` (IF-05) al conector de pila
-- [ ] Añadir el conector de cámara (IF-06)
-- [ ] Coordinar con la pareja de la PCB-4 la reasignación del buffer de imagen
-- [ ] Cerrar las 12 cotizaciones con precio estimado
-- [ ] Confirmar proveedor de PCB y fecha de consulta
+El esquemático tomó como punto de partida un proyecto de CubeSat de código abierto disponible en GitHub, cuya arquitectura fue adaptada a las necesidades del CubeSat UD34.
+
+Las principales modificaciones fueron:
+
+- Incorporación de una SDRAM externa de 32 MB con bus de datos de 8 bits.
+- Incorporación de una memoria eMMC de 4 GB.
+- Conservación de una memoria Flash NOR mediante Quad SPI.
+- Reducción del sistema de almacenamiento MRAM a una memoria.
+- Eliminación del receptor GPS del diseño de referencia.
+- Reducción a una única interfaz física CAN.
+- Redistribución de los pines y periféricos del microcontrolador.
+- Incorporación de interfaces UART para las ruedas de reacción.
+- Incorporación de señales PWM para el control de magnetorquers.
+- Incorporación de un conector de expansión GPIO.
+- Adaptación de las interfaces del conector PC/104.
+- Reorganización y validación de las conexiones jerárquicas.
+
+## 5. Organización del esquemático
+
+El proyecto fue desarrollado en Altium Designer mediante una estructura jerárquica de siete hojas esquemáticas.
+
+| Hoja | Descripción |
+|---|---|
+| Top.SchDoc | Hoja principal e interconexión de bloques |
+| MCU.SchDoc | Microcontrolador y asignación de periféricos |
+| MEMORY.SchDoc | Memorias externas |
+| SENSORS.SchDoc | IMU, magnetómetro e interfaces de sensores |
+| POWER-CRYSTAL.SchDoc | Alimentación, osciladores y supervisión |
+| Ports.SchDoc | Programación, depuración y expansión |
+| PC104_52-52.SchDoc | Interconexión con las demás tarjetas |
+
+La comunicación entre hojas se realiza mediante puertos, entradas de hoja, buses y Signal Harnesses.
+
+## 6. Contenido del repositorio
+
+El repositorio reúne los archivos correspondientes al diseño electrónico y su documentación técnica:
+
+- Proyecto nativo de Altium Designer.
+- Hojas esquemáticas.
+- Librerías de símbolos y footprints.
+- Hojas de datos de los componentes.
+- Informe técnico de la práctica 4.
+- Esquemáticos exportados en PDF.
+- Lista de materiales (BOM).
+- Análisis de costos por volumen de producción.
+- Matriz de restricciones eléctricas y de fabricación.
+- Cálculos de diseño.
+- Evidencias de validación eléctrica.
+- Diagramas de arquitectura e interconexión.
+
+## 7. Condiciones de fabricación
+
+Se seleccionó JLCPCB como fabricante de referencia para establecer las restricciones preliminares del diseño físico.
+
+| Parámetro | Especificación adoptada |
+|---|---|
+| Fabricante | JLCPCB |
+| Tipo de PCB | Rígida multicapa |
+| Material | FR-4 |
+| Número de capas | 6 |
+| Espesor total | 1,6 mm |
+| Cobre exterior | 1 oz |
+| Cobre interior | 0,5 oz |
+| Acabado superficial | ENIG |
+| Ancho general de pista | 0,15 mm |
+| Separación general de pistas | 0,15 mm |
+| Diámetro exterior de vía convencional | 0,60 mm |
+| Diámetro de taladro de vía | 0,30 mm |
+| Anillo anular de vía | 0,15 mm |
+| Distancia general del cobre al borde | 0,50 mm |
+
+Estas condiciones constituyen la base para la posterior implementación física de la tarjeta.
+
+## 8. Validación eléctrica
+
+El esquemático fue sometido al proceso de validación eléctrica ERC de Altium Designer.
+
+El reporte de validación conservado presenta:
+
+| Clasificación | Cantidad |
+|---|---:|
+| Errores fatales | 0 |
+| Errores | 0 |
+| Advertencias | 322 |
+
+Las advertencias registradas se encuentran clasificadas y documentadas en el informe técnico. Estas corresponden principalmente a objetos fuera de la cuadrícula, identificadores múltiples de red, tipos eléctricos de los pines y revisiones de componentes.
+
+## 9. Lista de materiales y análisis económico
+
+La lista de materiales contiene 41 partidas, correspondientes a 79 componentes físicos por tarjeta.
+
+El análisis económico considera los precios de los componentes según los volúmenes de compra y las estimaciones documentadas para referencias sin cotización completa.
+
+| Lote de tarjetas | Costo total (USD) | Costo por tarjeta (USD) |
+|---:|---:|---:|
+| 10 | 1.617,04 | 161,70 |
+| 100 | 14.486,47 | 144,86 |
+| 1000 | 139.812,54 | 139,81 |
+
+El incremento del volumen de producción permite obtener una reducción estimada del 13,54 % en el costo de los componentes por tarjeta, al comparar los lotes de 10 y 1000 unidades.
+
+El análisis excluye los costos de fabricación de la PCB, ensamblaje, transporte e impuestos.
+
+## 10. Herramientas utilizadas
+
+- Altium Designer.
+- Manufacturer Part Search.
+- ActiveBOM.
+- Microsoft Excel.
+- LaTeX / Overleaf.
+- GitHub.
+
+## 11. Instrucciones para abrir el proyecto
+
+1. Clonar o descargar el contenido del repositorio.
+2. Localizar la carpeta que contiene el proyecto de Altium.
+3. Abrir el archivo de extensión `.PrjPcb` mediante Altium Designer.
+4. Conservar la estructura original de carpetas y librerías.
+5. Abrir `Top.SchDoc` para visualizar la organización general.
+6. Ejecutar `Validate PCB Project` para consultar la validación eléctrica.
+
+Los archivos PDF permiten consultar el diseño y su documentación sin necesidad de instalar Altium Designer.
+
+## 12. Alcance académico
+
+El proyecto corresponde a la práctica 4 del Laboratorio de Diseño de Productos Electrónicos.
+
+Su alcance comprende la selección de componentes, el diseño de circuitos, la captura esquemática, la documentación de restricciones, la validación eléctrica y el análisis de costos.
+
+No comprende la implementación del software de vuelo, el enrutamiento de la PCB, la fabricación física ni la certificación para aplicaciones espaciales.
+
+## 13. Referencias
+
+- [Altium Designer — Documentación oficial](https://www.altium.com/documentation/)
+- [STMicroelectronics](https://www.st.com/)
+- [JLCPCB — Capacidades de fabricación](https://jlcpcb.com/capabilities/pcb-capabilities)
+- [JLCPCB — Control de impedancia](https://jlcpcb.com/impedance)
+- [DigiKey](https://www.digikey.com/)
+- [Mouser Electronics](https://www.mouser.com/)
+- [LCSC Electronics](https://www.lcsc.com/)
+
+Las referencias técnicas específicas y las hojas de datos utilizadas se encuentran documentadas en el informe técnico y en los archivos de soporte del proyecto.
 
 ---
 
-## Trazabilidad con la Práctica 3
+**CubeSat UD34 | OBC | Práctica 4**
 
-Cinco especificaciones se revisaron con fundamento numérico y quedan
-documentadas en el informe: **ET-12** (frecuencia del procesador), **ET-09**
-(memoria de trabajo), **ET-10** (almacenamiento masivo), **ET-34** (exactitud
-del reloj) y **RNF-15** (integridad de memoria).
-
-El informe explica, para cada una, el cálculo que sustenta la revisión y el
-efecto sobre el resto del sistema.
-
----
-
-## Historial de versiones
-
-| Etiqueta | Fecha | Contenido |
-|---|---|---|
-| `entrega-practica-cuatro` | *[completar: fecha]* | Diseño esquemático completo, BOM con precios, matriz de restricciones y análisis de costos |
+Universidad de Antioquia — Medellín, Colombia — 2026-2

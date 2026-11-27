@@ -1,0 +1,17 @@
+# Archivos temporales de Altium
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.lck
+*.bak
+
+# Archivos temporales de Windows y Office
+Thumbs.db
+desktop.ini
+~$*

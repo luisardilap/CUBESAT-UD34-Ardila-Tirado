@@ -1,0 +1,327 @@
+Class	Document	Source	Message	Time	Date	No.
+
+[Warning]	PC104_52-52.SchDoc	Compiler	Component H1 ESQ-126-39-G-D-001 at 7850mil,7900mil: Component revision is Out of Date.	10:35:29 p. m.	26/11/2026	1
+[Warning]	PC104_52-52.SchDoc	Compiler	Component H2 ESQ-126-39-G-D-001 at 11850mil,7900mil: Component revision is Out of Date.	10:35:29 p. m.	26/11/2026	2
+[Warning]	SENSORS.SchDoc	Compiler	Component U4 MMC5983MA at 8510mil,2640mil: Component revision is Out of Date.	10:35:29 p. m.	26/11/2026	3
+[Warning]	MEMORY.SchDoc	Compiler	Component U6 MR25H40MDF at 3370mil,10530mil: Component revision is Out of Date.	10:35:29 p. m.	26/11/2026	4
+[Warning]	MEMORY.SchDoc	Compiler	Component U10 S25HL512TFANHI010 at 1120mil,2270mil: Component revision is Out of Date.	10:35:29 p. m.	26/11/2026	5
+[Warning]	Top.SchDoc	Compiler	Net CAN1_RX has no driving source (Pin U1-122, Pin U8-1)	10:35:29 p. m.	26/11/2026	6
+[Warning]	MEMORY.SchDoc	Compiler	Net MRAM_MISO_BUF has no driving source (Pin U6-2, Pin U7-2)	10:35:29 p. m.	26/11/2026	7
+[Warning]	Top.SchDoc	Compiler	Net nCS_ISM330ISN has no driving source (Pin U1-56, Pin U2-12)	10:35:29 p. m.	26/11/2026	8
+[Warning]	Top.SchDoc	Compiler	Net nCS_MRAM has no driving source (Pin R20-1, Pin U1-83, Pin U6-1, Pin U7-1)	10:35:29 p. m.	26/11/2026	9
+[Warning]	SENSORS.SchDoc	Compiler	Net NetU2_10 has no driving source (Pin U2-10)	10:35:29 p. m.	26/11/2026	10
+[Warning]	Top.SchDoc	Compiler	Net SPI1_SCK has no driving source (Pin U1-1, Pin U2-13, Pin U4-1)	10:35:29 p. m.	26/11/2026	11
+[Warning]	MCU.SchDoc	Compiler	Net UART4_TX has no driving source (Pin U1-40, Pin U11-3)	10:35:29 p. m.	26/11/2026	12
+[Warning]	MCU.SchDoc	Compiler	Net USART1_TX has no driving source (Pin U1-120, Pin U12-3)	10:35:29 p. m.	26/11/2026	13
+[Warning]	MCU.SchDoc	Compiler	Net USART2_TX has no driving source (Pin U1-147, Pin U11-1)	10:35:29 p. m.	26/11/2026	14
+[Warning]	MCU.SchDoc	Compiler	Net USART6_TX has no driving source (Pin U1-157, Pin U12-1)	10:35:29 p. m.	26/11/2026	15
+[Warning]	Top.SchDoc	Compiler	Nets Bus Slice FMC_A[12..0] has multiple names (Net Label FMC_A[12..0] (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A[12..0](Passive), Sheet Entry U_MCU-SDRAM.FMC_A[12..0](Passive))	10:35:29 p. m.	26/11/2026	16
+[Warning]	Top.SchDoc	Compiler	Nets Bus Slice FMC_D[7..0] has multiple names (Net Label FMC_D[7..0] (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D[7..0](Passive), Sheet Entry U_MCU-SDRAM.FMC_D[7..0](Passive))	10:35:29 p. m.	26/11/2026	17
+[Warning]	Top.SchDoc	Compiler	Nets Element[0]: FMC_A12 has multiple names (Net Label FMC_A12 (4), Net Label FMC_A12 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A12(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A12(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	18
+[Warning]	Top.SchDoc	Compiler	Nets Element[0]: FMC_D7 has multiple names (Net Label FMC_D7 (4), Net Label FMC_D7 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D7(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D7(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	19
+[Warning]	Top.SchDoc	Compiler	Nets Element[1]: FMC_A11 has multiple names (Net Label FMC_A11 (4), Net Label FMC_A11 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A11(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A11(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	20
+[Warning]	Top.SchDoc	Compiler	Nets Element[1]: FMC_D6 has multiple names (Net Label FMC_D6 (4), Net Label FMC_D6 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D6(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D6(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	21
+[Warning]	Top.SchDoc	Compiler	Nets Element[2]: FMC_A10 has multiple names (Net Label FMC_A10 (4), Net Label FMC_A10 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A10(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A10(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	22
+[Warning]	Top.SchDoc	Compiler	Nets Element[2]: FMC_D5 has multiple names (Net Label FMC_D5 (4), Net Label FMC_D5 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D5(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D5(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	23
+[Warning]	Top.SchDoc	Compiler	Nets Element[3]: FMC_A9 has multiple names (Net Label FMC_A9 (4), Net Label FMC_A9 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A9(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A9(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	24
+[Warning]	Top.SchDoc	Compiler	Nets Element[3]: FMC_D4 has multiple names (Net Label FMC_D4 (4), Net Label FMC_D4 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D4(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D4(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	25
+[Warning]	Top.SchDoc	Compiler	Nets Element[4]: FMC_A8 has multiple names (Net Label FMC_A8 (4), Net Label FMC_A8 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A8(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A8(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	26
+[Warning]	Top.SchDoc	Compiler	Nets Element[4]: FMC_D3 has multiple names (Net Label FMC_D3 (4), Net Label FMC_D3 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D3(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D3(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	27
+[Warning]	Top.SchDoc	Compiler	Nets Element[5]: FMC_A7 has multiple names (Net Label FMC_A7 (4), Net Label FMC_A7 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A7(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A7(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	28
+[Warning]	Top.SchDoc	Compiler	Nets Element[5]: FMC_D2 has multiple names (Net Label FMC_D2 (4), Net Label FMC_D2 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D2(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D2(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	29
+[Warning]	Top.SchDoc	Compiler	Nets Element[6]: FMC_A6 has multiple names (Net Label FMC_A6 (4), Net Label FMC_A6 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A6(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A6(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	30
+[Warning]	Top.SchDoc	Compiler	Nets Element[6]: FMC_D1 has multiple names (Net Label FMC_D1 (4), Net Label FMC_D1 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D1(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D1(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	31
+[Warning]	Top.SchDoc	Compiler	Nets Element[7]: FMC_A5 has multiple names (Net Label FMC_A5 (4), Net Label FMC_A5 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A5(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A5(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	32
+[Warning]	Top.SchDoc	Compiler	Nets Element[7]: FMC_D0 has multiple names (Net Label FMC_D0 (4), Net Label FMC_D0 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_D0(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_D0(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	33
+[Warning]	Top.SchDoc	Compiler	Nets Element[8]: FMC_A4 has multiple names (Net Label FMC_A4 (4), Net Label FMC_A4 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A4(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A4(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	34
+[Warning]	Top.SchDoc	Compiler	Nets Element[9]: FMC_A3 has multiple names (Net Label FMC_A3 (4), Net Label FMC_A3 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A3(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A3(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	35
+[Warning]	Top.SchDoc	Compiler	Nets Element[10]: FMC_A2 has multiple names (Net Label FMC_A2 (4), Net Label FMC_A2 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A2(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A2(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	36
+[Warning]	Top.SchDoc	Compiler	Nets Element[11]: FMC_A1 has multiple names (Net Label FMC_A1 (4), Net Label FMC_A1 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A1(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A1(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	37
+[Warning]	Top.SchDoc	Compiler	Nets Element[12]: FMC_A0 has multiple names (Net Label FMC_A0 (4), Net Label FMC_A0 (Inferred) (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.FMC_A0(Passive) (Inferred), Sheet Entry U_MCU-SDRAM.FMC_A0(Passive) (Inferred))	10:35:29 p. m.	26/11/2026	38
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP4 has multiple names (Net Label ADC12_INP4 (2), Net Label PANEL_ADC3 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC3(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC3(Passive))	10:35:29 p. m.	26/11/2026	39
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP7 has multiple names (Net Label ADC12_INP7 (2), Net Label PANEL_ADC8 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC8(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC8(Passive))	10:35:29 p. m.	26/11/2026	40
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP8 has multiple names (Net Label ADC12_INP8 (2), Net Label PANEL_ADC4 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC4(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC4(Passive))	10:35:29 p. m.	26/11/2026	41
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP13 has multiple names (Net Label ADC12_INP13 (2), Net Label PANEL_ADC2 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC2(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC2(Passive))	10:35:29 p. m.	26/11/2026	42
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP14 has multiple names (Net Label ADC12_INP14 (2), Net Label PANEL_ADC5 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC5(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC5(Passive))	10:35:29 p. m.	26/11/2026	43
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP15 has multiple names (Net Label ADC12_INP15 (2), Net Label PANEL_ADC6 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC6(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC6(Passive))	10:35:29 p. m.	26/11/2026	44
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC12_INP19 has multiple names (Net Label ADC12_INP19 (2), Net Label PANEL_ADC7 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC7(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC7(Passive))	10:35:29 p. m.	26/11/2026	45
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC123_INP11 has multiple names (Net Label ADC123_INP11 (2), Net Label PANEL_ADC0 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC0(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC0(Passive))	10:35:29 p. m.	26/11/2026	46
+[Warning]	Top.SchDoc	Compiler	Nets Wire ADC123_INP12 has multiple names (Net Label ADC123_INP12 (2), Net Label PANEL_ADC1 (2), Sheet Entry PC104_52-52-ADC_PANELS.ADC1(Passive), Sheet Entry U_MCU-ADC_PANELS.ADC1(Passive))	10:35:29 p. m.	26/11/2026	47
+[Warning]	Top.SchDoc	Compiler	Nets Wire BA0 has multiple names (Net Label BA0 (2), Net Label FMC_BA0 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.BA0(Passive), Sheet Entry U_MCU-SDRAM.BA0(Passive))	10:35:29 p. m.	26/11/2026	48
+[Warning]	Top.SchDoc	Compiler	Nets Wire BA1 has multiple names (Net Label BA1 (2), Net Label FMC_BA1 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.BA1(Passive), Sheet Entry U_MCU-SDRAM.BA1(Passive))	10:35:29 p. m.	26/11/2026	49
+[Warning]	Top.SchDoc	Compiler	Nets Wire CAN1_RX has multiple names (Net Label CAN1_RX (2), Sheet Entry PC104_52-52-CAN.RX(Passive), Sheet Entry U_MCU-CAN.RX(Passive))	10:35:29 p. m.	26/11/2026	50
+[Warning]	Top.SchDoc	Compiler	Nets Wire CAN1_TX has multiple names (Net Label CAN1_TX (2), Sheet Entry PC104_52-52-CAN.TX(Passive), Sheet Entry U_MCU-CAN.TX(Passive))	10:35:29 p. m.	26/11/2026	51
+[Warning]	Top.SchDoc	Compiler	Nets Wire CAS has multiple names (Net Label CAS (2), Net Label FMC_SDNCAS (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.CAS#(Passive), Sheet Entry U_MCU-SDRAM.CAS#(Passive))	10:35:29 p. m.	26/11/2026	52
+[Warning]	Top.SchDoc	Compiler	Nets Wire CK has multiple names (Net Label CK (2), Net Label SDMMC1_CK (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.CK(Passive), Sheet Entry U_MCU-eMMC.CK(Passive))	10:35:29 p. m.	26/11/2026	53
+[Warning]	Top.SchDoc	Compiler	Nets Wire CKE has multiple names (Net Label CKE (2), Net Label FMC_SDCKE0 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.CKE(Passive), Sheet Entry U_MCU-SDRAM.CKE(Passive))	10:35:29 p. m.	26/11/2026	54
+[Warning]	Top.SchDoc	Compiler	Nets Wire CLK has multiple names (Net Label CLK (2), Net Label FMC_SDCLK (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.CLK(Passive), Sheet Entry U_MCU-SDRAM.CLK(Passive))	10:35:29 p. m.	26/11/2026	55
+[Warning]	Top.SchDoc	Compiler	Nets Wire CMD has multiple names (Net Label CMD (2), Net Label SDMMC1_CMD (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.CMD(Passive), Sheet Entry U_MCU-eMMC.CMD(Passive))	10:35:29 p. m.	26/11/2026	56
+[Warning]	Top.SchDoc	Compiler	Nets Wire CS has multiple names (Net Label CS (2), Net Label FMC_SDNE0 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.CS#(Passive), Sheet Entry U_MCU-SDRAM.CS#(Passive))	10:35:29 p. m.	26/11/2026	57
+[Warning]	Top.SchDoc	Compiler	Nets Wire D0 has multiple names (Net Label D0 (2), Net Label SDMMC1_D0 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D0(Passive), Sheet Entry U_MCU-eMMC.D0(Passive))	10:35:29 p. m.	26/11/2026	58
+[Warning]	Top.SchDoc	Compiler	Nets Wire D1 has multiple names (Net Label D1 (2), Net Label SDMMC1_D1 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D1(Passive), Sheet Entry U_MCU-eMMC.D1(Passive))	10:35:29 p. m.	26/11/2026	59
+[Warning]	Top.SchDoc	Compiler	Nets Wire D2 has multiple names (Net Label D2 (2), Net Label SDMMC1_D2 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D2(Passive), Sheet Entry U_MCU-eMMC.D2(Passive))	10:35:29 p. m.	26/11/2026	60
+[Warning]	Top.SchDoc	Compiler	Nets Wire D3 has multiple names (Net Label D3 (2), Net Label SDMMC1_D3 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D3(Passive), Sheet Entry U_MCU-eMMC.D3(Passive))	10:35:29 p. m.	26/11/2026	61
+[Warning]	Top.SchDoc	Compiler	Nets Wire D4 has multiple names (Net Label D4 (2), Net Label SDMMC1_D4 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D4(Passive), Sheet Entry U_MCU-eMMC.D4(Passive))	10:35:29 p. m.	26/11/2026	62
+[Warning]	Top.SchDoc	Compiler	Nets Wire D5 has multiple names (Net Label D5 (2), Net Label SDMMC1_D5 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D5(Passive), Sheet Entry U_MCU-eMMC.D5(Passive))	10:35:29 p. m.	26/11/2026	63
+[Warning]	Top.SchDoc	Compiler	Nets Wire D6 has multiple names (Net Label D6 (2), Net Label SDMMC1_D6 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D6(Passive), Sheet Entry U_MCU-eMMC.D6(Passive))	10:35:29 p. m.	26/11/2026	64
+[Warning]	Top.SchDoc	Compiler	Nets Wire D7 has multiple names (Net Label D7 (2), Net Label SDMMC1_D7 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.D7(Passive), Sheet Entry U_MCU-eMMC.D7(Passive))	10:35:29 p. m.	26/11/2026	65
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D0 has multiple names (Net Label DCMI_D0 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D0(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D0(Passive))	10:35:29 p. m.	26/11/2026	66
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D1 has multiple names (Net Label DCMI_D1 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D1(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D1(Passive))	10:35:29 p. m.	26/11/2026	67
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D2 has multiple names (Net Label DCMI_D2 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D2(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D2(Passive))	10:35:29 p. m.	26/11/2026	68
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D3 has multiple names (Net Label DCMI_D3 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D3(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D3(Passive))	10:35:29 p. m.	26/11/2026	69
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D4 has multiple names (Net Label DCMI_D4 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D4(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D4(Passive))	10:35:29 p. m.	26/11/2026	70
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D5 has multiple names (Net Label DCMI_D5 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D5(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D5(Passive))	10:35:29 p. m.	26/11/2026	71
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D6 has multiple names (Net Label DCMI_D6 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D6(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D6(Passive))	10:35:29 p. m.	26/11/2026	72
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D7 has multiple names (Net Label DCMI_D7 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D7(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D7(Passive))	10:35:29 p. m.	26/11/2026	73
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D8 has multiple names (Net Label DCMI_D8 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D8(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D8(Passive))	10:35:29 p. m.	26/11/2026	74
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D9 has multiple names (Net Label DCMI_D9 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D9(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D9(Passive))	10:35:29 p. m.	26/11/2026	75
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D10 has multiple names (Net Label DCMI_D10 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D10(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D10(Passive))	10:35:29 p. m.	26/11/2026	76
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_D11 has multiple names (Net Label DCMI_D11 (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_D11(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_D11(Passive))	10:35:29 p. m.	26/11/2026	77
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_HSYNC has multiple names (Net Label DCMI_HSYNC (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_HYSINC(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_HYSINC(Passive))	10:35:29 p. m.	26/11/2026	78
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_PIXCLK has multiple names (Net Label DCMI_PIXCLK (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_PCLK(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_PCLK(Passive))	10:35:29 p. m.	26/11/2026	79
+[Warning]	Top.SchDoc	Compiler	Nets Wire DCMI_VSYNC has multiple names (Net Label DCMI_VSYNC (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_VSYNC(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_VSYNC(Passive))	10:35:29 p. m.	26/11/2026	80
+[Warning]	Top.SchDoc	Compiler	Nets Wire DEBUG_2_OBC has multiple names (Net Label DEBUG_2_OBC (2), Net Label DEBUG_RX (2), Sheet Entry U_MCU-USART1.RX(Passive), Sheet Entry U_Ports-MASTER_PORTS.DEBUG_UART.RX(Passive))	10:35:29 p. m.	26/11/2026	81
+[Warning]	Top.SchDoc	Compiler	Nets Wire DEBUG_TX has multiple names (Net Label DEBUG_TX (2), Net Label OBC_2_DEBUG (2), Sheet Entry U_MCU-USART1.TX(Passive), Sheet Entry U_Ports-MASTER_PORTS.DEBUG_UART.TX(Passive))	10:35:29 p. m.	26/11/2026	82
+[Warning]	MCU.SchDoc	Compiler	Nets Wire DONE has multiple names (Net Label DONE (2), Net Label DONE_WD (2), Sheet Entry POWER&CRYSTAL-DONE_WD(Input))	10:35:29 p. m.	26/11/2026	83
+[Warning]	Top.SchDoc	Compiler	Nets Wire DQM has multiple names (Net Label DQM (2), Net Label FMC_NBL0 (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.DQM(Passive), Sheet Entry U_MCU-SDRAM.DQM(Passive))	10:35:29 p. m.	26/11/2026	84
+[Warning]	Top.SchDoc	Compiler	Nets Wire DRDY_MMC5983MA has multiple names (Net Label DRDY_MMC5983MA (4), Sheet Entry IMU_MAG_ADCS-DRDY_MMC5983MA(Output), Sheet Entry U_MCU-SENSORS_GPIO.GPIO05(Passive))	10:35:29 p. m.	26/11/2026	85
+[Warning]	Top.SchDoc	Compiler	Nets Wire EMMC_RST_n has multiple names (Net Label EMMC_RST_n (2), Net Label nRST (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-eMMC.nRST(Passive), Sheet Entry U_MCU-eMMC.nRST(Passive))	10:35:29 p. m.	26/11/2026	86
+[Warning]	Top.SchDoc	Compiler	Nets Wire FMC_SDNRAS has multiple names (Net Label FMC_SDNRAS (2), Net Label RAS (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.RAS#(Passive), Sheet Entry U_MCU-SDRAM.RAS#(Passive))	10:35:29 p. m.	26/11/2026	87
+[Warning]	Top.SchDoc	Compiler	Nets Wire FMC_SDNWE has multiple names (Net Label FMC_SDNWE (3), Net Label WE (2), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SDRAM.WE#(Passive), Sheet Entry U_MCU-SDRAM.WE#(Passive))	10:35:29 p. m.	26/11/2026	88
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO01 has multiple names (Net Label GPIO01 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO01(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO01(Passive))	10:35:29 p. m.	26/11/2026	89
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO02 has multiple names (Net Label GPIO02 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO02(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO02(Passive))	10:35:29 p. m.	26/11/2026	90
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO03 has multiple names (Net Label GPIO03 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO03(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO03(Passive))	10:35:29 p. m.	26/11/2026	91
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO04 has multiple names (Net Label GPIO04 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO04(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO04(Passive))	10:35:29 p. m.	26/11/2026	92
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO05 has multiple names (Net Label GPIO05 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO05(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO05(Passive))	10:35:29 p. m.	26/11/2026	93
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO06 has multiple names (Net Label GPIO06 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO06(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO06(Passive))	10:35:29 p. m.	26/11/2026	94
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO07 has multiple names (Net Label GPIO07 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO07(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO07(Passive))	10:35:29 p. m.	26/11/2026	95
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO08 has multiple names (Net Label GPIO08 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO08(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO08(Passive))	10:35:29 p. m.	26/11/2026	96
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO09 has multiple names (Net Label GPIO09 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO09(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO09(Passive))	10:35:29 p. m.	26/11/2026	97
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO10 has multiple names (Net Label GPIO10 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO10(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO10(Passive))	10:35:29 p. m.	26/11/2026	98
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO11 has multiple names (Net Label GPIO11 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO11(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO11(Passive))	10:35:29 p. m.	26/11/2026	99
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO12 has multiple names (Net Label GPIO12 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO12(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO12(Passive))	10:35:29 p. m.	26/11/2026	100
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO13 has multiple names (Net Label GPIO13 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO13(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO13(Passive))	10:35:29 p. m.	26/11/2026	101
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO14 has multiple names (Net Label GPIO14 (4), Sheet Entry U_MCU-PORTS_GPIO.GPIO14(Passive), Sheet Entry U_Ports-MASTER_PORTS.PORTS_GPIO.GPIO14(Passive))	10:35:29 p. m.	26/11/2026	102
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO_CAM_TRIGGER has multiple names (Net Label GPIO_CAM_TRIGGER (4), Sheet Entry PC104_52-52-CAM_DCMI.CAM_TRIGGER(Passive), Sheet Entry U_MCU-CAM_DCMI.CAM_TRIGGER(Passive))	10:35:29 p. m.	26/11/2026	103
+[Warning]	Top.SchDoc	Compiler	Nets Wire GPIO_SPI3_CS has multiple names (Net Label GPIO_SPI3_CS (2), Net Label SPI3_CS (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI3.nCS(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI3.nCS(Passive))	10:35:29 p. m.	26/11/2026	104
+[Warning]	MCU.SchDoc	Compiler	Nets Wire HSE_IN has multiple names (Net Label HSE_IN (4), Sheet Entry POWER&CRYSTAL-CRYSTAL.HSE_IN(Passive))	10:35:29 p. m.	26/11/2026	105
+[Warning]	MCU.SchDoc	Compiler	Nets Wire HSE_OUT has multiple names (Net Label HSE_OUT (4), Sheet Entry POWER&CRYSTAL-CRYSTAL.HSE_OUT(Passive))	10:35:29 p. m.	26/11/2026	106
+[Warning]	Top.SchDoc	Compiler	Nets Wire I2C2_SCL has multiple names (Net Label I2C2_SCL (2), Net Label I2C2_SCL_CAM (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.I2C2.SCL(Passive), Sheet Entry U_MCU-MASTER_I2C.I2C2.SCL(Passive))	10:35:29 p. m.	26/11/2026	107
+[Warning]	Top.SchDoc	Compiler	Nets Wire I2C2_SDA has multiple names (Net Label I2C2_SDA (2), Net Label I2C2_SDA_CAM (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.I2C2.SDA(Passive), Sheet Entry U_MCU-MASTER_I2C.I2C2.SDA(Passive))	10:35:29 p. m.	26/11/2026	108
+[Warning]	Top.SchDoc	Compiler	Nets Wire I2C3_SCL has multiple names (Net Label I2C3_SCL (2), Net Label I2C3_SCL_CAM (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.I2C3.SCL(Passive), Sheet Entry U_MCU-MASTER_I2C.I2C3.SCL(Passive))	10:35:29 p. m.	26/11/2026	109
+[Warning]	Top.SchDoc	Compiler	Nets Wire I2C3_SDA has multiple names (Net Label I2C3_SDA (2), Net Label I2C3_SDA_CAM (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.I2C3.SDA(Passive), Sheet Entry U_MCU-MASTER_I2C.I2C3.SDA(Passive))	10:35:29 p. m.	26/11/2026	110
+[Warning]	Top.SchDoc	Compiler	Nets Wire INT1_ISM330ISN has multiple names (Net Label INT1_ISM330ISN (4), Sheet Entry IMU_MAG_ADCS-INT1_ISM330ISN(Output), Sheet Entry U_MCU-SENSORS_GPIO.GPIO02(Passive))	10:35:29 p. m.	26/11/2026	111
+[Warning]	Top.SchDoc	Compiler	Nets Wire INT2_ISM330ISN has multiple names (Net Label INT2_ISM330ISN (4), Sheet Entry IMU_MAG_ADCS-INT2_ISM330ISN(I/O), Sheet Entry U_MCU-SENSORS_GPIO.GPIO03(Passive))	10:35:29 p. m.	26/11/2026	112
+[Warning]	Top.SchDoc	Compiler	Nets Wire LPUART1_RX has multiple names (Net Label LPUART1_RX (2), Net Label UART_D_RX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_D.RX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_D.RX(Passive))	10:35:29 p. m.	26/11/2026	113
+[Warning]	Top.SchDoc	Compiler	Nets Wire LPUART1_TX has multiple names (Net Label LPUART1_TX (2), Net Label UART_D_TX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_D.TX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_D.TX(Passive))	10:35:29 p. m.	26/11/2026	114
+[Warning]	MCU.SchDoc	Compiler	Nets Wire LSE_IN has multiple names (Net Label LSE_IN (4), Sheet Entry POWER&CRYSTAL-CRYSTAL.LSE_IN(Passive))	10:35:29 p. m.	26/11/2026	115
+[Warning]	MCU.SchDoc	Compiler	Nets Wire LSE_OUT has multiple names (Net Label LSE_OUT (4), Sheet Entry POWER&CRYSTAL-CRYSTAL.LSE_OUT(Passive))	10:35:29 p. m.	26/11/2026	116
+[Warning]	Top.SchDoc	Compiler	Nets Wire MTQ_X_PWM1 has multiple names (Net Label MTQ_X_PWM1 (2), Net Label TIM2_CH1 (2), Sheet Entry PC104_52-52-MTQ_CTRL.MTQ_X_PWM1(Passive), Sheet Entry U_MCU-MTQ_CTRL.MTQ_X_PWM1(Passive))	10:35:29 p. m.	26/11/2026	117
+[Warning]	Top.SchDoc	Compiler	Nets Wire MTQ_X_PWM2 has multiple names (Net Label MTQ_X_PWM2 (2), Net Label TIM2_CH4 (2), Sheet Entry PC104_52-52-MTQ_CTRL.MTQ_X_PWM2(Passive), Sheet Entry U_MCU-MTQ_CTRL.MTQ_X_PWM2(Passive))	10:35:29 p. m.	26/11/2026	118
+[Warning]	Top.SchDoc	Compiler	Nets Wire MTQ_Y_PWM1 has multiple names (Net Label MTQ_Y_PWM1 (2), Net Label TIM4_CH1 (2), Sheet Entry PC104_52-52-MTQ_CTRL.MTQ_Y_PWM1(Passive), Sheet Entry U_MCU-MTQ_CTRL.MTQ_Y_PWM1(Passive))	10:35:29 p. m.	26/11/2026	119
+[Warning]	Top.SchDoc	Compiler	Nets Wire MTQ_Y_PWM2 has multiple names (Net Label MTQ_Y_PWM2 (2), Net Label TIM4_CH2 (2), Sheet Entry PC104_52-52-MTQ_CTRL.MTQ_Y_PWM2(Passive), Sheet Entry U_MCU-MTQ_CTRL.MTQ_Y_PWM2(Passive))	10:35:29 p. m.	26/11/2026	120
+[Warning]	Top.SchDoc	Compiler	Nets Wire MTQ_Z_PWM1 has multiple names (Net Label MTQ_Z_PWM1 (2), Net Label TIM5_CH2 (2), Sheet Entry PC104_52-52-MTQ_CTRL.MTQ_Z_PWM1(Passive), Sheet Entry U_MCU-MTQ_CTRL.MTQ_Z_PWM1(Passive))	10:35:29 p. m.	26/11/2026	121
+[Warning]	Top.SchDoc	Compiler	Nets Wire MTQ_Z_PWM2 has multiple names (Net Label MTQ_Z_PWM2 (2), Net Label TIM5_CH3 (2), Sheet Entry PC104_52-52-MTQ_CTRL.MTQ_Z_PWM2(Passive), Sheet Entry U_MCU-MTQ_CTRL.MTQ_Z_PWM2(Passive))	10:35:29 p. m.	26/11/2026	122
+[Warning]	Top.SchDoc	Compiler	Nets Wire nCS_ISM330ISN has multiple names (Net Label nCS_ISM330ISN (5), Sheet Entry IMU_MAG_ADCS-nCS_ISM330ISN(Input), Sheet Entry U_MCU-SENSORS_GPIO.GPIO01(Passive))	10:35:29 p. m.	26/11/2026	123
+[Warning]	Top.SchDoc	Compiler	Nets Wire nCS_MMC5983MA has multiple names (Net Label nCS_MMC5983MA (5), Sheet Entry IMU_MAG_ADCS-nCS_MMC5983MA(Input), Sheet Entry U_MCU-SENSORS_GPIO.GPIO04(Passive))	10:35:29 p. m.	26/11/2026	124
+[Warning]	Top.SchDoc	Compiler	Nets Wire nCS_MRAM has multiple names (Net Label nCS_MRAM (6), Sheet Entry SDRAM-FLASH-MRAM-eMMC-nCS_MRAM(Input), Sheet Entry U_MCU-SENSORS_GPIO.GPIO06(Passive))	10:35:29 p. m.	26/11/2026	125
+[Warning]	Top.SchDoc	Compiler	Nets Wire QUADSPI_BK1_IO0 has multiple names (Net Label QUADSPI_BK1_IO0 (4), Sheet Entry SDRAM-FLASH-MRAM-eMMC-QUAD_SPI.IO0(Passive), Sheet Entry U_MCU-QUAD_SPI.IO0(Passive))	10:35:29 p. m.	26/11/2026	126
+[Warning]	Top.SchDoc	Compiler	Nets Wire QUADSPI_BK1_IO1 has multiple names (Net Label QUADSPI_BK1_IO1 (4), Sheet Entry SDRAM-FLASH-MRAM-eMMC-QUAD_SPI.IO1(Passive), Sheet Entry U_MCU-QUAD_SPI.IO1(Passive))	10:35:29 p. m.	26/11/2026	127
+[Warning]	Top.SchDoc	Compiler	Nets Wire QUADSPI_BK1_IO2 has multiple names (Net Label QUADSPI_BK1_IO2 (4), Sheet Entry SDRAM-FLASH-MRAM-eMMC-QUAD_SPI.IO2(Passive), Sheet Entry U_MCU-QUAD_SPI.IO2(Passive))	10:35:29 p. m.	26/11/2026	128
+[Warning]	Top.SchDoc	Compiler	Nets Wire QUADSPI_BK1_IO3 has multiple names (Net Label QUADSPI_BK1_IO3 (4), Sheet Entry SDRAM-FLASH-MRAM-eMMC-QUAD_SPI.IO3(Passive), Sheet Entry U_MCU-QUAD_SPI.IO3(Passive))	10:35:29 p. m.	26/11/2026	129
+[Warning]	Top.SchDoc	Compiler	Nets Wire QUADSPI_BK1_NCS has multiple names (Net Label QUADSPI_BK1_NCS (4), Sheet Entry SDRAM-FLASH-MRAM-eMMC-QUAD_SPI.NCS(Passive), Sheet Entry U_MCU-QUAD_SPI.NCS(Passive))	10:35:29 p. m.	26/11/2026	130
+[Warning]	Top.SchDoc	Compiler	Nets Wire QUADSPI_CLK has multiple names (Net Label QUADSPI_CLK (4), Sheet Entry SDRAM-FLASH-MRAM-eMMC-QUAD_SPI.CLK(Passive), Sheet Entry U_MCU-QUAD_SPI.CLK(Passive))	10:35:29 p. m.	26/11/2026	131
+[Warning]	Top.SchDoc	Compiler	Nets Wire RW1_RX has multiple names (Net Label RW1_RX (2), Net Label UART_A_RX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_A.RX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_A.RX(Passive))	10:35:29 p. m.	26/11/2026	132
+[Warning]	Top.SchDoc	Compiler	Nets Wire RW1_TX has multiple names (Net Label RW1_TX (2), Net Label UART_A_TX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_A.TX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_A.TX(Passive))	10:35:29 p. m.	26/11/2026	133
+[Warning]	Top.SchDoc	Compiler	Nets Wire RW2_RX has multiple names (Net Label RW2_RX (2), Net Label UART_B_RX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_B.RX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_B.RX(Passive))	10:35:29 p. m.	26/11/2026	134
+[Warning]	Top.SchDoc	Compiler	Nets Wire RW2_TX has multiple names (Net Label RW2_TX (2), Net Label UART_B_TX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_B.TX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_B.TX(Passive))	10:35:29 p. m.	26/11/2026	135
+[Warning]	Top.SchDoc	Compiler	Nets Wire RW3_RX has multiple names (Net Label RW3_RX (2), Net Label UART_C_RX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_C.RX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_C.RX(Passive))	10:35:29 p. m.	26/11/2026	136
+[Warning]	Top.SchDoc	Compiler	Nets Wire RW3_TX has multiple names (Net Label RW3_TX (2), Net Label UART_C_TX (2), Sheet Entry PC104_52-52-MASTER_PC104_52-52.UART_C.TX(Passive), Sheet Entry U_MCU-MASTER_UART.UART_C.TX(Passive))	10:35:29 p. m.	26/11/2026	137
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI1_MISO has multiple names (Net Label SPI1_MISO (3), Net Label SPI4_MISO (2), Sheet Entry IMU_MAG_ADCS-SPI1.MISO(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI1.MISO(Passive))	10:35:29 p. m.	26/11/2026	138
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI1_MOSI has multiple names (Net Label SPI1_MOSI (3), Net Label SPI4_MOSI (2), Sheet Entry IMU_MAG_ADCS-SPI1.MOSI(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI1.MOSI(Passive))	10:35:29 p. m.	26/11/2026	139
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI1_SCK has multiple names (Net Label SPI1_SCK (3), Net Label SPI4_SCK (2), Sheet Entry IMU_MAG_ADCS-SPI1.SCK(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI1.SCK(Passive))	10:35:29 p. m.	26/11/2026	140
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI2_MISO has multiple names (Net Label SPI2_MISO (6), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI2.MISO(Passive), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SPI2.MISO(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI2.MISO(Passive))	10:35:29 p. m.	26/11/2026	141
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI2_MOSI has multiple names (Net Label SPI2_MOSI (6), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI2.MOSI(Passive), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SPI2.MOSI(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI2.MOSI(Passive))	10:35:29 p. m.	26/11/2026	142
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI2_SCK has multiple names (Net Label SPI2_SCK (6), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI2.SCK(Passive), Sheet Entry SDRAM-FLASH-MRAM-eMMC-SPI2.SCK(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI2.SCK(Passive))	10:35:29 p. m.	26/11/2026	143
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI3_MISO has multiple names (Net Label SPI3_MISO (4), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI3.MISO(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI3.MISO(Passive))	10:35:29 p. m.	26/11/2026	144
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI3_MOSI has multiple names (Net Label SPI3_MOSI (4), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI3.MOSI(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI3.MOSI(Passive))	10:35:29 p. m.	26/11/2026	145
+[Warning]	Top.SchDoc	Compiler	Nets Wire SPI3_SCK has multiple names (Net Label SPI3_SCK (4), Sheet Entry PC104_52-52-MASTER_PC104_52-52.SPI3.SCK(Passive), Sheet Entry U_MCU-MASTER_SPI.SPI3.SCK(Passive))	10:35:29 p. m.	26/11/2026	146
+[Warning]	MCU.SchDoc	Compiler	Nets Wire VDD_MCU has multiple names (Net Label VDD_MCU, Net Label VDDA, Net Label VDDIO2, Power Object VDD_MCU (13))	10:35:29 p. m.	26/11/2026	147
+[Warning]	MCU.SchDoc	Compiler	Nets Wire WAKE has multiple names (Net Label WAKE (4), Sheet Entry POWER&CRYSTAL-WAKE_WD(Input))	10:35:29 p. m.	26/11/2026	148
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector ADC_PANELS at 10060mil,8936.772mil	10:35:29 p. m.	26/11/2026	149
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Connector CAM_DCMI at 3270mil,2986.772mil	10:35:29 p. m.	26/11/2026	150
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector CAM_DCMI at 10100mil,3884.882mil	10:35:29 p. m.	26/11/2026	151
+[Warning]	POWER-CRYSTAL.SchDoc	Compiler	Off grid Harness Connector CRYSTAL at 1870mil,5819.922mil	10:35:29 p. m.	26/11/2026	152
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector CRYSTAL at 13350.078mil,8295.591mil	10:35:29 p. m.	26/11/2026	153
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Connector eMMC at 870mil,5629.922mil	10:35:29 p. m.	26/11/2026	154
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector eMMC at 14230mil,10939.922mil	10:35:29 p. m.	26/11/2026	155
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector PORTS_GPIO at 13310mil,5163.92mil	10:35:29 p. m.	26/11/2026	156
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Connector SDRAM at 1170mil,8701.102mil	10:35:29 p. m.	26/11/2026	157
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector SDRAM at 10140mil,7165.434mil	10:35:29 p. m.	26/11/2026	158
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Connector SPI2 at 5902.047mil,10930mil	10:35:29 p. m.	26/11/2026	159
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector UART_A at 2730mil,6142.52mil	10:35:29 p. m.	26/11/2026	160
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Connector UART_B at 2700mil,5590.554mil	10:35:29 p. m.	26/11/2026	161
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS- at 10860mil,8636.772mil	10:35:29 p. m.	26/11/2026	162
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC0 at 3560mil,4266.772mil	10:35:29 p. m.	26/11/2026	163
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC0 at 10060mil,8886.772mil	10:35:29 p. m.	26/11/2026	164
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC1 at 3560mil,4169.676mil	10:35:29 p. m.	26/11/2026	165
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC1 at 10060mil,8786.772mil	10:35:29 p. m.	26/11/2026	166
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC2 at 3560mil,4072.579mil	10:35:29 p. m.	26/11/2026	167
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC2 at 10060mil,8686.772mil	10:35:29 p. m.	26/11/2026	168
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC3 at 3560mil,3975.483mil	10:35:29 p. m.	26/11/2026	169
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC3 at 10060mil,8586.772mil	10:35:29 p. m.	26/11/2026	170
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC4 at 3560mil,3878.386mil	10:35:29 p. m.	26/11/2026	171
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC4 at 10060mil,8486.772mil	10:35:29 p. m.	26/11/2026	172
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC5 at 3560mil,3781.29mil	10:35:29 p. m.	26/11/2026	173
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC5 at 10060mil,8386.772mil	10:35:29 p. m.	26/11/2026	174
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC6 at 3560mil,3684.193mil	10:35:29 p. m.	26/11/2026	175
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC6 at 10060mil,8304.193mil	10:35:29 p. m.	26/11/2026	176
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC7 at 3560mil,3587.097mil	10:35:29 p. m.	26/11/2026	177
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry ADC_PANELS-ADC7 at 10060mil,8207.097mil	10:35:29 p. m.	26/11/2026	178
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI- at 4070mil,2199.371mil	10:35:29 p. m.	26/11/2026	179
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI- at 10900mil,3097.481mil	10:35:29 p. m.	26/11/2026	180
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D0 at 3270mil,2936.772mil	10:35:29 p. m.	26/11/2026	181
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D0 at 10100mil,3834.882mil	10:35:29 p. m.	26/11/2026	182
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D1 at 3270mil,2836.772mil	10:35:29 p. m.	26/11/2026	183
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D1 at 10100mil,3734.882mil	10:35:29 p. m.	26/11/2026	184
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D2 at 3270mil,2736.772mil	10:35:29 p. m.	26/11/2026	185
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D2 at 10100mil,3634.882mil	10:35:29 p. m.	26/11/2026	186
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D3 at 3270mil,2636.772mil	10:35:29 p. m.	26/11/2026	187
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D3 at 10100mil,3534.882mil	10:35:29 p. m.	26/11/2026	188
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D4 at 3270mil,2536.772mil	10:35:29 p. m.	26/11/2026	189
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D4 at 10100mil,3434.882mil	10:35:29 p. m.	26/11/2026	190
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D5 at 3270mil,2436.772mil	10:35:29 p. m.	26/11/2026	191
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D5 at 10100mil,3334.882mil	10:35:29 p. m.	26/11/2026	192
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D6 at 3270mil,2354.193mil	10:35:29 p. m.	26/11/2026	193
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D6 at 10100mil,3252.303mil	10:35:29 p. m.	26/11/2026	194
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D7 at 3270mil,2257.097mil	10:35:29 p. m.	26/11/2026	195
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D7 at 10100mil,3155.207mil	10:35:29 p. m.	26/11/2026	196
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D8 at 10100mil,3058.11mil	10:35:29 p. m.	26/11/2026	197
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D9 at 3270mil,2046.221mil	10:35:29 p. m.	26/11/2026	198
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D9 at 10100mil,2944.331mil	10:35:29 p. m.	26/11/2026	199
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D10 at 3270mil,1928.11mil	10:35:29 p. m.	26/11/2026	200
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D10 at 10100mil,2826.221mil	10:35:29 p. m.	26/11/2026	201
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_D11 at 10100mil,2708.11mil	10:35:29 p. m.	26/11/2026	202
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_HYSINC at 3270mil,1573.779mil	10:35:29 p. m.	26/11/2026	203
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_HYSINC at 10100mil,2471.89mil	10:35:29 p. m.	26/11/2026	204
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_PCLK at 3270mil,1691.89mil	10:35:29 p. m.	26/11/2026	205
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_TRIGGER at 3270mil,1455.669mil	10:35:29 p. m.	26/11/2026	206
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_TRIGGER at 10100mil,2353.779mil	10:35:29 p. m.	26/11/2026	207
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_VSYNC at 3270mil,1337.559mil	10:35:29 p. m.	26/11/2026	208
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CAM_DCMI-CAM_VSYNC at 10100mil,2235.669mil	10:35:29 p. m.	26/11/2026	209
+[Warning]	POWER-CRYSTAL.SchDoc	Compiler	Off grid Harness Entry CRYSTAL- at 2499.922mil,5544.331mil	10:35:29 p. m.	26/11/2026	210
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CRYSTAL-HSE_IN at 13350.078mil,8165.669mil	10:35:29 p. m.	26/11/2026	211
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CRYSTAL-HSE_OUT at 13350.078mil,8065.669mil	10:35:29 p. m.	26/11/2026	212
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CRYSTAL-LSE_IN at 13350.078mil,7965.669mil	10:35:29 p. m.	26/11/2026	213
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry CRYSTAL-LSE_OUT at 13350.078mil,7865.669mil	10:35:29 p. m.	26/11/2026	214
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry eMMC- at 1355.039mil,5039.37mil	10:35:29 p. m.	26/11/2026	215
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry eMMC- at 14715.039mil,10349.37mil	10:35:29 p. m.	26/11/2026	216
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry MASTER_I2C-I2C2 at 2600mil,8654.331mil	10:35:29 p. m.	26/11/2026	217
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO- at 14110mil,4376.518mil	10:35:29 p. m.	26/11/2026	218
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO01 at 13310mil,5113.92mil	10:35:29 p. m.	26/11/2026	219
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO03 at 13310mil,4904.228mil	10:35:29 p. m.	26/11/2026	220
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO04 at 13310mil,4799.382mil	10:35:29 p. m.	26/11/2026	221
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO05 at 13310mil,4694.537mil	10:35:29 p. m.	26/11/2026	222
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO06 at 13310mil,4589.691mil	10:35:29 p. m.	26/11/2026	223
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO07 at 13310mil,4484.846mil	10:35:29 p. m.	26/11/2026	224
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO09 at 13310mil,4275.155mil	10:35:29 p. m.	26/11/2026	225
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO10 at 13310mil,4170.309mil	10:35:29 p. m.	26/11/2026	226
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO11 at 13310mil,4065.464mil	10:35:29 p. m.	26/11/2026	227
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO12 at 13310mil,3960.618mil	10:35:29 p. m.	26/11/2026	228
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO13 at 13310mil,3855.773mil	10:35:29 p. m.	26/11/2026	229
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry PORTS_GPIO-GPIO14 at 13310mil,3750.927mil	10:35:29 p. m.	26/11/2026	230
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry QUAD_SPI-CLK at 2831.498mil,530mil	10:35:29 p. m.	26/11/2026	231
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry QUAD_SPI-IO0 at 2831.498mil,930mil	10:35:29 p. m.	26/11/2026	232
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry QUAD_SPI-IO1 at 2831.498mil,830mil	10:35:29 p. m.	26/11/2026	233
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry QUAD_SPI-IO2 at 2831.498mil,730mil	10:35:29 p. m.	26/11/2026	234
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry QUAD_SPI-IO3 at 2831.498mil,630mil	10:35:29 p. m.	26/11/2026	235
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry QUAD_SPI-NCS at 2831.498mil,430mil	10:35:29 p. m.	26/11/2026	236
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM- at 10940mil,5984.332mil	10:35:29 p. m.	26/11/2026	237
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-BA0 at 1170mil,8228.661mil	10:35:29 p. m.	26/11/2026	238
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-BA0 at 10140mil,6692.993mil	10:35:29 p. m.	26/11/2026	239
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-BA1 at 1170mil,7992.441mil	10:35:29 p. m.	26/11/2026	240
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-BA1 at 10140mil,6456.772mil	10:35:29 p. m.	26/11/2026	241
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-CAS# at 1170mil,6693.227mil	10:35:29 p. m.	26/11/2026	242
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-CAS# at 10140mil,5157.559mil	10:35:29 p. m.	26/11/2026	243
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-CKE at 1170mil,7165.669mil	10:35:29 p. m.	26/11/2026	244
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-CLK at 1170mil,7323.149mil	10:35:29 p. m.	26/11/2026	245
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-CLK at 10140mil,5787.48mil	10:35:29 p. m.	26/11/2026	246
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-CS# at 1170mil,7008.188mil	10:35:29 p. m.	26/11/2026	247
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-CS# at 10140mil,5472.52mil	10:35:29 p. m.	26/11/2026	248
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-DQM at 1170mil,6378.267mil	10:35:29 p. m.	26/11/2026	249
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-DQM at 10140mil,4842.598mil	10:35:29 p. m.	26/11/2026	250
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-FMC_A[12..0] at 1170mil,7519.999mil	10:35:29 p. m.	26/11/2026	251
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-FMC_A[12..0] at 10140mil,5984.331mil	10:35:29 p. m.	26/11/2026	252
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-FMC_D[7..0] at 1170mil,7756.22mil	10:35:29 p. m.	26/11/2026	253
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-FMC_D[7..0] at 10140mil,6220.552mil	10:35:29 p. m.	26/11/2026	254
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-RAS# at 1170mil,6850.708mil	10:35:29 p. m.	26/11/2026	255
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-RAS# at 10140mil,5315.039mil	10:35:29 p. m.	26/11/2026	256
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SDRAM-WE# at 1170mil,6535.747mil	10:35:29 p. m.	26/11/2026	257
+[Warning]	MCU.SchDoc	Compiler	Off grid Harness Entry SDRAM-WE# at 10140mil,5000.078mil	10:35:29 p. m.	26/11/2026	258
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Harness Entry SPI2- at 5902.047mil,10730mil	10:35:29 p. m.	26/11/2026	259
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label ADC12_INP8 at 4760mil,8103.228mil	10:35:29 p. m.	26/11/2026	260
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D0 at 2290mil,2936.772mil	10:35:29 p. m.	26/11/2026	261
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D1 at 2290mil,2836.772mil	10:35:29 p. m.	26/11/2026	262
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D2 at 2290mil,2736.772mil	10:35:29 p. m.	26/11/2026	263
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D3 at 2290mil,2636.772mil	10:35:29 p. m.	26/11/2026	264
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D5 at 2290mil,2436.772mil	10:35:29 p. m.	26/11/2026	265
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D6 at 2290mil,2354.193mil	10:35:29 p. m.	26/11/2026	266
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D7 at 2290mil,2257.097mil	10:35:29 p. m.	26/11/2026	267
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D9 at 2290mil,2046.221mil	10:35:29 p. m.	26/11/2026	268
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_D10 at 2290mil,1928.11mil	10:35:29 p. m.	26/11/2026	269
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_HSYNC at 2290mil,1573.779mil	10:35:29 p. m.	26/11/2026	270
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_PIXCLK at 2290mil,1691.89mil	10:35:29 p. m.	26/11/2026	271
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label DCMI_VSYNC at 2290mil,1337.559mil	10:35:29 p. m.	26/11/2026	272
+[Warning]	Top.SchDoc	Compiler	Off grid Net Label DRDY_MMC5983MA at 4603.087mil,7900mil	10:35:29 p. m.	26/11/2026	273
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label FMC_A[12..0] at 10140mil,5984.331mil	10:35:29 p. m.	26/11/2026	274
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label FMC_D2 at 270mil,8503.333mil	10:35:29 p. m.	26/11/2026	275
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label FMC_D3 at 270mil,8384.666mil	10:35:29 p. m.	26/11/2026	276
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label FMC_D3 at 8780mil,6816mil	10:35:29 p. m.	26/11/2026	277
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label FMC_D4 at 270mil,8266mil	10:35:29 p. m.	26/11/2026	278
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label FMC_D4 at 8780mil,6712mil	10:35:29 p. m.	26/11/2026	279
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label FMC_D5 at 270mil,8147.333mil	10:35:29 p. m.	26/11/2026	280
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label FMC_D5 at 8780mil,6608mil	10:35:29 p. m.	26/11/2026	281
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label FMC_D6 at 270mil,8028.667mil	10:35:29 p. m.	26/11/2026	282
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label FMC_D6 at 8780mil,6504mil	10:35:29 p. m.	26/11/2026	283
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label FMC_D[7..0] at 1100mil,7756.22mil	10:35:29 p. m.	26/11/2026	284
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label FMC_D[7..0] at 10140mil,6220.552mil	10:35:29 p. m.	26/11/2026	285
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO01 at 12850mil,5113.92mil	10:35:29 p. m.	26/11/2026	286
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO03 at 12850mil,4904.228mil	10:35:29 p. m.	26/11/2026	287
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO04 at 12850mil,4799.382mil	10:35:29 p. m.	26/11/2026	288
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO05 at 12850mil,4694.537mil	10:35:29 p. m.	26/11/2026	289
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO06 at 12850mil,4589.691mil	10:35:29 p. m.	26/11/2026	290
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO07 at 12850mil,4484.846mil	10:35:29 p. m.	26/11/2026	291
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO09 at 12850mil,4275.155mil	10:35:29 p. m.	26/11/2026	292
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO10 at 12850mil,4170.309mil	10:35:29 p. m.	26/11/2026	293
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO11 at 12850mil,4065.464mil	10:35:29 p. m.	26/11/2026	294
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO12 at 12850mil,3960.618mil	10:35:29 p. m.	26/11/2026	295
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO13 at 12850mil,3855.773mil	10:35:29 p. m.	26/11/2026	296
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label GPIO14 at 12850mil,3750.927mil	10:35:29 p. m.	26/11/2026	297
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label GPIO_CAM_TRIGGER at 2290mil,1455.669mil	10:35:29 p. m.	26/11/2026	298
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label HSE_IN at 12860.078mil,8165.669mil	10:35:29 p. m.	26/11/2026	299
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label HSE_OUT at 12860.078mil,8065.669mil	10:35:29 p. m.	26/11/2026	300
+[Warning]	Top.SchDoc	Compiler	Off grid Net Label INT1_ISM330ISN at 4769.004mil,8300mil	10:35:29 p. m.	26/11/2026	301
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label LSE_IN at 12860.078mil,7965.669mil	10:35:29 p. m.	26/11/2026	302
+[Warning]	MCU.SchDoc	Compiler	Off grid Net Label LSE_OUT at 12860.078mil,7865.669mil	10:35:29 p. m.	26/11/2026	303
+[Warning]	Top.SchDoc	Compiler	Off grid Net Label nCS_ISM330ISN at 4808.995mil,8400mil	10:35:29 p. m.	26/11/2026	304
+[Warning]	Top.SchDoc	Compiler	Off grid Net Label nCS_MMC5983MA at 4703.351mil,8000mil	10:35:29 p. m.	26/11/2026	305
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC0 at 4220mil,4266.772mil	10:35:29 p. m.	26/11/2026	306
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC1 at 4220mil,4169.676mil	10:35:29 p. m.	26/11/2026	307
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC2 at 4220mil,4072.579mil	10:35:29 p. m.	26/11/2026	308
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC3 at 4220mil,3975.483mil	10:35:29 p. m.	26/11/2026	309
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC4 at 4220mil,3878.386mil	10:35:29 p. m.	26/11/2026	310
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC5 at 4220mil,3781.29mil	10:35:29 p. m.	26/11/2026	311
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC6 at 4220mil,3684.193mil	10:35:29 p. m.	26/11/2026	312
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Net Label PANEL_ADC7 at 4220mil,3587.097mil	10:35:29 p. m.	26/11/2026	313
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label QUADSPI_BK1_IO0 at 3771.498mil,930mil	10:35:29 p. m.	26/11/2026	314
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label QUADSPI_BK1_IO1 at 3771.498mil,830mil	10:35:29 p. m.	26/11/2026	315
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label QUADSPI_BK1_IO2 at 3771.498mil,730mil	10:35:29 p. m.	26/11/2026	316
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label QUADSPI_BK1_IO3 at 3771.498mil,630mil	10:35:29 p. m.	26/11/2026	317
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label QUADSPI_BK1_NCS at 3771.498mil,430mil	10:35:29 p. m.	26/11/2026	318
+[Warning]	MEMORY.SchDoc	Compiler	Off grid Net Label QUADSPI_CLK at 3771.498mil,530mil	10:35:29 p. m.	26/11/2026	319
+[Warning]	Ports.SchDoc	Compiler	Off grid Net Label SWDIO at 6399.215mil,6770mil	10:35:29 p. m.	26/11/2026	320
+[Warning]	PC104_52-52.SchDoc	Compiler	Off grid Port ADC_PANELS at 1987.866mil,3890mil	10:35:29 p. m.	26/11/2026	321
+[Warning]	Ports.SchDoc	Compiler	Off grid Port SWCLK at 5219.215mil,6590mil	10:35:29 p. m.	26/11/2026	322
+[Warning]	Ports.SchDoc	Compiler	Off grid Port SWDIO at 5246.755mil,6770mil	10:35:29 p. m.	26/11/2026	323
+[Warning]	SENSORS.SchDoc	Compiler	Unconnected Pin U2-10 at 2080mil,3890mil	10:35:29 p. m.	26/11/2026	324
+[Info]	CubeSatUD3A Ardila-Tirado.PrjPcb	Compiler	Compile successful, no errors found.	10:35:29 p. m.	26/11/2026	325
