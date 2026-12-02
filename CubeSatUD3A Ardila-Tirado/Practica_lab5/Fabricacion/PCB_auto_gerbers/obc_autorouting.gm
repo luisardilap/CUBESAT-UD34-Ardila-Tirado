@@ -1,0 +1,15 @@
+%FSTAX23Y23*%
+%MOIN*%
+%SFA1B1*%
+
+%IPPOS*%
+%ADD114C,0.001000*%
+%LNobc_autorouting-1*%
+%LPD*%
+G54D114*
+X0Y0D02*
+X03775D01*
+Y0299*
+X0*
+Y0*
+M02*
